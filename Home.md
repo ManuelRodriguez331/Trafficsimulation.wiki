@@ -1,8 +1,6 @@
 ### to do
-* code example: behaviortree from wikipedia
-* threading in c++
 * perhaps box2d code example 
-* git commands
+* convergent vs divergent thinking
 
 ### Table of Contents  
 [Introduction](#introduction)
@@ -31,7 +29,7 @@
 ## Motivation for creating a Wiki
 This Wiki has the obligation to identify major research literature for programming a robot. The goal is, to leave out much information as possible. Not the creation of new knowledge is desired, but a knowledge selection. Even the content here in the wiki itself, should be reduced in future.
 
-More than 50M papers are listed at Google Scholar. Additional, many robotics blog are available at the internet. On the website of major universities are also presentations and thesis available which are not included in the Google Scholar directory but in the normal websearch and every day new papers are created by the community. If we believe Researchgate and Academia.edu, the future wil be, that even non-academics are uploading their papers to the internet and citing each other. I can't see a lack of information, but an information explosion. For the keyword “Robotics”, Google Scholar finds 2M papers and the term “neural networks” results into 1.6M documents. Surely, it is possible to write another paper and upload the idea to one of the preprint servers on the internet, but this wouldn't solve the problem. What is the problem? It is not, of how to build robot. This is written in the paper which are already out there. .The problem is, what information is relevant which exists today.
+More than 50M papers are listed at Google Scholar. Additional, many robotics blog are available on the internet. At the websites of major universities are also presentations and thesis available, which are not included in the Google Scholar directory but in normal websearch and every day new papers are created by the community. If we believe Researchgate and Academia.edu, the future wil be, that even non-academics are uploading their papers to the internet and citing each other. I can't see a lack of information, but an information explosion. For the keyword “Robotics”, Google Scholar finds 2M papers and the term “neural networks” results into 1.6M documents. Surely, it is possible to write another paper and upload the idea to one of the preprint servers on the internet, but this wouldn't solve the problem. What is the problem? It is not, of how to build robot. This is already written in the papers which are out. The problem is, what information is relevant which exists today.
 
 What is ontopic? Everything which cites relevant literature which is already out there. This can be a paper from Google Scholar or a normal weblog. It must be important and should not increase the chaos. In case of doubt, an information isn't relevant and can be deleted. I think the original Wikipedia is a good role model. The admins there are deleting much and early. The aim is not to promote yet another robotics paper, but to aggregate existing information into a much broader perspective.
 
@@ -57,7 +55,7 @@ After searching a bit around in the internet, I figured out that github has per 
 ## How to publish a paper
 The Lyx textprocessor is the most advanced tool for academic writing. In contrast to Google Docs, it supports hyphenations, floating figures and the text can be entered offline. For getting the standard scholarly look, select the column mode and use the font Computer Modern Roman. At the end of the document, the bibtex-compatible reference list must be insert. Sometimes, Lyx crashes. I have no idea why, perhaps it runs more smoothly under MS-Windows.
 
-After converting the document into the PDF format, it can be uploaded to Academia.edu. The service is not perfect, but it is the best available. The prediction is, that the paper will never get be cited, because it is not in the Google Scholar directory. And if the paper is not in that directory, no other author will find it and so it will get no citations. That is a tragedy, but as a reparation, a normal Google websearch for “site:academia.edu mypaper” will find the document and the file can be downloaded by other users of Academia.edu.
+After converting the document into the PDF format, it can be uploaded to preprint server. Either a commercial one which is financed by ads or a institutional repository which is financed by the public. The prediction is, that the paper will never get be cited, because it is not in the Google Scholar directory. And if the paper is not in that directory, no other author will find it and so it will get no citations. That is a tragedy, but as a reparation, a normal Google websearch will find the document and the file can be downloaded by other users.
 
 The writing style of an academic paper should be oriented on prose, that means natural colloquial speech is enough. If the text has no references to other sources, it is not a problem. In case of doubt it is good idea to leave out any citations. They can be inserted later or never. The own paper is not Wikipedia, so no admin will press the deletion button. Nice looking graphics and mindmaps can be created with the “dia” software which is opensource like Lyx. The software is available for all major operating system and can export a file to the .svg vector format.
 
@@ -81,16 +79,16 @@ What is unsolved is everything which goes into the direction of automation. That
 ## Artificial Intelligence
 Some researchers in the past have tried out new things for programming robots and virtual characters. Here is a list of some attempts:
 
-* __Jack virtual human__ (norman badler et. al)
+* __Jack virtual human__ Phillips, C. B., & Badler, N. I. (1991). Interactive behaviors for bipedal articulated figures (Vol. 25, No. 4, pp. 359-362). ACM. --- (Norman Badler, <https://scholar.google.com/citations?user=e8e5qGcAAAAJ&hl=en&oi=ao>)
 * __Twig, an open-source procedural character animation system__
-Horswill, I. D. (2009). Lightweight procedural animation with believable physical interactions. IEEE Transactions on Computational Intelligence and AI in Games, 1(1), 39-49.
+Horswill, I. D. (2009). Lightweight procedural animation with believable physical interactions. IEEE Transactions on Computational Intelligence and AI in Games, 1(1), 39-49. ------ Ian Douglas Horswill, <https://scholar.google.com/citations?user=YZesz7sAAAAJ&hl=en&oi=sra>
 
-* __DMP__ (Stefan Schaal)
+* __DMP__ (Stefan Schaal, <https://scholar.google.com/citations?user=YGQs1AYAAAAJ&hl=en&oi=ao>)
 * __Poeticon++__
-Yang, Y., Guha, A., Fermüller, C., & Aloimonos, Y. (2014, November). Manipulation action tree bank: A knowledge resource for humanoids. In Humanoid Robots (Humanoids), 2014 14th IEEE-RAS International Conference on (pp. 987-992). IEEE.
+Yang, Y., Guha, A., Fermüller, C., & Aloimonos, Y. (2014, November). Manipulation action tree bank: A knowledge resource for humanoids. In Humanoid Robots (Humanoids), 2014 14th IEEE-RAS International Conference on (pp. 987-992). IEEE. ----- Yiannis Aloimonos, <https://scholar.google.com/citations?user=7QmEsOwAAAAJ&hl=en&oi=sra>
 
 * __SIMBICON finite state machine for walking__
-Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped locomotion control. In ACM Transactions on Graphics (TOG) (Vol. 26, No. 3, p. 105). ACM.
+Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped locomotion control. In ACM Transactions on Graphics (TOG) (Vol. 26, No. 3, p. 105). ACM. ------ Michiel van de Panne, <https://scholar.google.com/citations?user=lJwPbcUAAAAJ&hl=en&oi=ao>
 
 * __OpenAI gym toolbox for reinforcement learning__
 Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., & Zaremba, W. (2016). OpenAI gym. arXiv preprint arXiv:1606.01540.
@@ -104,11 +102,26 @@ The following list is not part of robotics itself, but is necessary to realize a
 * Programming languages: C++, Python
 * object oriented programming, Multilevel-Inheritance
 * IDE: geany, Eclipse
-* C++ Threads
 * Physics engine, graphics engine
-* versioncontrol git
 * pathplanner: navmesh, RRT
 * inverse kinematics
+
+__C++ Threads__
+```
+std::thread thread1;
+thread1=std::thread(&classname::methodname, this);
+thread1.detach();
+---
+compile: clang++ -std=c++14 -pthread file.cpp
+```
+
+__versioncontrol git__
+```
+git init (create new project)
+git add file.cpp (add file)
+git commit -am "TEXT" (Commit)
+git tag v0.1 893ffbd8f3 (Tagging)
+```
 
 
 <a name="directions"/></a>
@@ -130,8 +143,18 @@ __Neural Networks__
 * neural networks
 
 __AI Scripting__
-* Behavior Trees
 * AI Scripting
+* procedural animation
+
+__AI scripting: Behavior Trees__
+```
+void task(std::string name) {
+  if (name=="init") metaaction("abs",{100,100},{500,100});
+  if (name=="pregrasp") metaaction("object",{-50,0},{+50,0});
+  if (name=="grasp") metaaction("object",{-20,0},{+20,0});
+}
+```
+
 
 __Modelling__
 * Object oriented programming
@@ -142,9 +165,10 @@ __Modelling__
 
 __misc__
 * video surveillance
-* procedural animation
 * inverse reinforcement learning
 * grounding reinforcement learning
+
+
 
 
 <a name="weblinks"/></a>

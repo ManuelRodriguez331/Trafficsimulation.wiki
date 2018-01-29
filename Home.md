@@ -15,7 +15,8 @@
 [Projects from the past](#projectspast)
 * [What problems are already solved?](#solved)
 * [Artificial Intelligence](#ai)
-* [ Useful programming tools](#programmingtools) 
+* [Useful programming tools](#programmingtools) 
+* [Robotics competitions](#roboticscompetitions) 
 
 [Possible directions for research](#directions)
 
@@ -32,6 +33,10 @@ This Wiki has the obligation to identify major research literature for programmi
 More than 50M papers are listed at Google Scholar. Additional, many robotics blog are available on the internet. At the websites of major universities are also presentations and thesis available, which are not included in the Google Scholar directory but in normal websearch and every day new papers are created by the community. If we believe Researchgate and Academia.edu, the future wil be, that even non-academics are uploading their papers to the internet and citing each other. I can't see a lack of information, but an information explosion. For the keyword “Robotics”, Google Scholar finds 2M papers and the term “neural networks” results into 1.6M documents. Surely, it is possible to write another paper and upload the idea to one of the preprint servers on the internet, but this wouldn't solve the problem. What is the problem? It is not, of how to build robot. This is already written in the papers which are out. The problem is, what information is relevant which exists today.
 
 What is ontopic? Everything which cites relevant literature which is already out there. This can be a paper from Google Scholar or a normal weblog. It must be important and should not increase the chaos. In case of doubt, an information isn't relevant and can be deleted. I think the original Wikipedia is a good role model. The admins there are deleting much and early. The aim is not to promote yet another robotics paper, but to aggregate existing information into a much broader perspective.
+
+**Contributing to the Wiki**
+
+You want to edit this Wiki? Nope. That is not allowed. The first alternative is to fork the github project and edit the wiki in your own space. The second alternative is to open an issue here in the bugtracker and explain what's wrong with the wiki.
 
 <a name="background"/></a>
 ## Technical background
@@ -123,6 +128,17 @@ git commit -am "TEXT" (Commit)
 git tag v0.1 893ffbd8f3 (Tagging)
 ```
 
+<a name="roboticscompetitions"/></a>
+## Robotics competitions
+* IEEE Micromouse competition (robot mice in a maze, since late 1970s)
+* RoboCup (robotics football, since 1997)
+* FIRST LEGO League (beginner robotics challenge, since 1998)
+* DARPA Grand Challenge (autonomous driving, since 2004)
+* Mario AI Competition (ingame-AI is playing Super Mario, since 2009)
+* Student StarCraft AI Tournament (realtime strategy game, since 2011)
+* DARPA Robotics Challenge (humanoid robotics, since 2012)
+* IBM Watson AI xprize (cognitive computing, since 2016)
+
 
 <a name="directions"/></a>
 # Possible directions for research
@@ -175,3 +191,4 @@ __misc__
 # Weblinks
 * Markdown online editor, <https://jbt.github.io/markdown-editor/>
 * Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
+* Scholarpedia, <http://www.scholarpedia.org>

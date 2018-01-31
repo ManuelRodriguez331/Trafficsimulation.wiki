@@ -20,6 +20,9 @@
 
 [Possible directions for research](#directions)
 
+[Technical description](#technical)
+* [Learning from demonstration](#learningfromdemonstration)
+
 [Weblinks](#weblinks)
 
 
@@ -99,6 +102,8 @@ Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped lo
 Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., & Zaremba, W. (2016). OpenAI gym. arXiv preprint arXiv:1606.01540.
 * __Inverse Reinforcement Learning__
  Atkeson, C. G., & Schaal, S. (1997, July). Robot learning from demonstration. In ICML (Vol. 97, pp. 12-20).
+* __Steering__
+Reynolds, Craig W. "Steering behaviors for autonomous characters." Game developers conference. Vol. 1999. 1999.
 
 <a name="programmingtools"/></a>
 ## Useful programming tools
@@ -185,6 +190,16 @@ __misc__
 * grounding reinforcement learning
 
 
+<a name="technical"/></a>
+# Technical description
+<a name="learningfromdemonstration"/></a>
+## Learning from demonstration
+The reactive steering paradigm of Craig Reynolds uses a spline for guide wheeled robots. If the robot is outside of the path, he must change the direction to go back to the line. This concept can be generalized to movement over time. A good example is the inverted pendulum problem. The x-axes starts at timecode 0 and ends at timecode 10 seconds. The y-axis consists of the angle of pendulum. The curve in the diagram describes the wanted angle over time. The real pendulum can be on the line or outside the line. With feedback-control it is possible to bring the real angle.in accordance to the wanted angle.
+
+Describing the goal curve can be done with manual demonstration which is generating dots. In the second step the dots are interpolated by a differential equation. This is called linear regressing in machine learning. As a consequence two problems occurring:
+
+1. how to bring the real pendulum to the wanted curve
+2. how the shape of the curve looks like
 
 
 <a name="weblinks"/></a>

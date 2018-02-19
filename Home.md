@@ -1,25 +1,14 @@
 ### to do
-* perhaps box2d code example 
-* convergent vs divergent thinking
 * Learning from demonstration as time-series chart.
 * computer based training
-* explanation of an annotated bibliography
+
 
 ### Table of Contents  
 [Introduction](#introduction)
-* [Motivation for creating a Wiki](#motivation)
-* [Technical background](#background) 
 
 [Creating new knowledge](#creating)
-* [How to bring robotics forward?](#bringroboticsforward)
-* [How to publish a paper](#publishapaper) 
-* [Writing in English](#writinginenglish)
 
 [Projects from the past](#projectspast)
-* [What problems are already solved?](#solved)
-* [Artificial Intelligence](#ai)
-* [Useful programming tools](#programmingtools) 
-* [Robotics competitions](#roboticscompetitions) 
 
 [Possible directions for research](#directions)
 
@@ -31,7 +20,6 @@
 
 <a name="introduction"/></a>
 # Introduction
-<a name="motivation"/></a>
 ## Motivation for creating a Wiki
 This Wiki has the obligation to identify major research literature for programming a robot. The goal is, to leave out much information as possible. Not the creation of new knowledge is desired, but a knowledge selection. Even the content here in the wiki itself, should be reduced in future.
 
@@ -43,17 +31,20 @@ What is ontopic? Everything which cites relevant literature which is already out
 
 You want to edit this Wiki? Nope. That is not allowed. The first alternative is to fork the github project and edit the wiki in your own space. The second alternative is to open an issue here in the bugtracker and explain what's wrong with the wiki.
 
-<a name="background"/></a>
 ## Technical background
 Creating a wiki from scratch is not as easy as writing a blog. In the past, the “Wikispaces” provider was a place for free Wikis in the internet. But their service is no longer available for free. The Wikia space is a community devoted to Femdom topics like Starwars and Simpson, which is interesting to read but has nothing to do with engineering. Wikipedia itself has reached a very high standard, especially in the area of Artificial Intelligence, but their target audience is the public. Inside Wikipedia, most authors are non-technicians.
 
 After searching a bit around in the internet, I figured out that github has per default the feature for creating a wiki in addition to a programming project. The wiki is not so advanced like a mediawiki installation, but for simple purposes it is more than sufficient. So my idea is, to give it a chance and build a wiki from scratch.
 
+## Description of the annotated bibliography
+An annotated bibliography is similar to a peer-review process, an overlay journal and a quality control. In the normal internet, this is called a manual created directory, for a example a list of useful blogs. In academia, annotated bibliographies are compiled with the aim to determine which knowledge is relevant. Using a Wiki for this task is possible. That means, many people can edit the Wiki at the same time. Annotated bibliographies are important in a Open Science environment, in which everybody can publish a paper.
+
+The overall workflow for creating knowledge is done in two parts. In the divergent step, new information is produced as pdf-documents and uploaded to a preprint server. Apart from a simple plagiarism check, no further quality judgement is done. Instead, the users are encouraged to produce as much information they can. In a second step, an annotated bibliography is created in a wiki format which is referencing to papers on the preprint server. Here is a strict quality judgement happening, that means, non-sense papers are detected and high-quality information is presented to the reader. The second step is called convergent, because existing information was peer-reviewed and filtered out by experts.
 
 
 <a name="creating"/></a>
 # Creating new knowledge
-<a name="bringroboticsforward"/></a>
+
 ## How to bring robotics forward?
 1. imagine a complicated task, for example pick&place with an arduino robotarm an object.
 2. try out a possible solution which has to do with Artificial Intelligence for example Reinforcement Learning
@@ -61,7 +52,6 @@ After searching a bit around in the internet, I figured out that github has per 
 4. Write a paper about the issue, and explain what is going wrong
 5. repeat the process with another task, and a new solution
 
-<a name="publishapaper"/></a>
 ## How to publish a paper
 The Lyx textprocessor is the most advanced tool for academic writing. In contrast to Google Docs, it supports hyphenations, floating figures and the text can be entered offline. For getting the standard scholarly look, select the column mode and use the font Computer Modern Roman. At the end of the document, the bibtex-compatible reference list must be insert. Sometimes, Lyx crashes. I have no idea why, perhaps it runs more smoothly under MS-Windows.
 
@@ -69,7 +59,6 @@ After converting the document into the PDF format, it can be uploaded to a prepr
 
 The writing style of an academic paper should be oriented on prose, that means natural colloquial speech is enough. If the text has no references to other sources, it is not a problem. In case of doubt it is good idea to leave out any citations. They can be inserted later or never. The own paper is not Wikipedia, so no admin will press the deletion button. Nice looking graphics and mindmaps can be created with the “dia” software which is opensource like Lyx. The software is available for all major operating system and can export a file to the .svg vector format.
 
-<a name="writinginenglish"/></a>
 ## Writing in English
 Non-native speaker are in trouble, because their English is on the level of globish English. This language has not more than 1000 words, and if the speaker isn't an expert for grammar, this will lowering the quality further. But, writing a paper in globish is better, than use any other language. The good news is, that the writing skills are increasing dramatically with practice. That means, even if someone has never before written an essay in English he needs not more than 6 months to be great in that language.
 
@@ -79,35 +68,12 @@ A simple but effective hint for beginners is to never stop writing, and if the s
 
 <a name="projectspast"/></a>
 # Projects from the past
-<a name="solved"/></a>
+
 ## What problems are already solved?
 Previous computing researchers have invented the computer itself, programming languages, better hardware and operating systems. From the beginning of 1990s until today a standard setup for a robotics system consists of a microcontroller, a table-sized robotarm, a camera and a workstation in which all components are connected. Every piece of the installation works fine. They are standard-component which are sold by computer manufacturers. Controlling of the robot arm is possible with a joystick and a mouse. The human operator presses buttons, and the robot takes an object.
 
 What is unsolved is everything which goes into the direction of automation. That means, the manual control of the robotarm is the only option the operator has. He has no macro which he can activates, no learning algorithm which can adapt to new situation and it is not possible to program the robot. Sure, the operator can program a sequence of steps, but this would be fixed and is not capable of doing the task robustly again. Manual control the robot arm is economical not practically. It takes longer to pick the object with the robot than doing the same without any computer or robotics.
 
-<a name="ai"/></a>
-## Artificial Intelligence
-Some researchers in the past have tried out new things for programming robots and virtual characters. Here is a list of some attempts:
-
-* __Jack virtual human__ Phillips, C. B., & Badler, N. I. (1991). Interactive behaviors for bipedal articulated figures (Vol. 25, No. 4, pp. 359-362). ACM. --- (Norman Badler, <https://scholar.google.com/citations?user=e8e5qGcAAAAJ&hl=en&oi=ao>)
-* __Twig, an open-source procedural character animation system__
-Horswill, I. D. (2009). Lightweight procedural animation with believable physical interactions. IEEE Transactions on Computational Intelligence and AI in Games, 1(1), 39-49. ------ Ian Douglas Horswill, <https://scholar.google.com/citations?user=YZesz7sAAAAJ&hl=en&oi=sra>
-
-* __DMP__ (Stefan Schaal, <https://scholar.google.com/citations?user=YGQs1AYAAAAJ&hl=en&oi=ao>)
-* __Poeticon++__
-Yang, Y., Guha, A., Fermüller, C., & Aloimonos, Y. (2014, November). Manipulation action tree bank: A knowledge resource for humanoids. In Humanoid Robots (Humanoids), 2014 14th IEEE-RAS International Conference on (pp. 987-992). IEEE. ----- Yiannis Aloimonos, <https://scholar.google.com/citations?user=7QmEsOwAAAAJ&hl=en&oi=sra>
-
-* __SIMBICON finite state machine for walking__
-Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped locomotion control. In ACM Transactions on Graphics (TOG) (Vol. 26, No. 3, p. 105). ACM. ------ Michiel van de Panne, <https://scholar.google.com/citations?user=lJwPbcUAAAAJ&hl=en&oi=ao>
-
-* __OpenAI gym toolbox for reinforcement learning__
-Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., & Zaremba, W. (2016). OpenAI gym. arXiv preprint arXiv:1606.01540.
-* __Inverse Reinforcement Learning__
- Atkeson, C. G., & Schaal, S. (1997, July). Robot learning from demonstration. In ICML (Vol. 97, pp. 12-20).
-* __Steering__
-Reynolds, Craig W. "Steering behaviors for autonomous characters." Game developers conference. Vol. 1999. 1999.
-
-<a name="programmingtools"/></a>
 ## Useful programming tools
 The following list is not part of robotics itself, but is necessary to realize a working robot-control-system. Most of these techniques are used in normal game-programming and operating system programming too and they are well documented outside of academia:
 
@@ -135,7 +101,6 @@ git commit -am "TEXT" (Commit)
 git tag v0.1 893ffbd8f3 (Tagging)
 ```
 
-<a name="roboticscompetitions"/></a>
 ## Robotics competitions
 * IEEE Micromouse competition (robot mice in a maze, since late 1970s)
 * RoboCup (robotics football, since 1997)
@@ -206,45 +171,95 @@ Describing the goal curve can be done with manual demonstration which is generat
 
 <a name="bibliography"/></a>
 # Annotated Bibliography
-## Weblinks
-* Markdown online editor, <https://jbt.github.io/markdown-editor/>
-* Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
-* Scholarpedia, <http://www.scholarpedia.org>
-
-## Papers
-### Learning from Demonstration
-Bentivegna, D. C., and Christopher G. Atkeson. "Using primitives in learning from observation." First IEEE-RAS International Conference on Humanoid Robots (Humanoids 2000). 2000.
-
-### BEAM robotics
-Hasslacher, Brosl, and Mark W. Tilden. "Living machines." Robotics and autonomous systems 15.1-2 (1995): 143-169.
-
-### RRT programming
-http://msl.cs.illinois.edu/~lavalle/sub/rrt.py
-
-Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 649x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
-
-### Multimodal planning
-Barry, Jennifer Lynn. Manipulation with diverse actions. Diss. Massachusetts Institute of Technology, 2013.
-
+## Programming
 ### Autoit scripting AI
 Carvalho, Matheus C. Practical Laboratory Automation: Made Easy with AutoIt. John Wiley & Sons, 2017.
 
-### Philosophical insights about limitations of artificial intelligence
-Dreyfus, Hubert L. "Alchemy and artificial intelligence." (1965).
-
-### Language guided planning
-Kaplan, Russell, Christopher Sauer, and Alexander Sosa. "Beating atari with natural language guided reinforcement learning." arXiv preprint arXiv:1704.05539 (2017).
-
-Domain knowledge about the Atari game "Montezuma’s Revenge" is encoded in natural language primitive and is executed by a DQN neural network.
-
-### Interactive control
-Olson, Edwin, et al. "Progress toward multi‐robot reconnaissance and the MAGIC 2010 competition." Journal of Field Robotics 29.5 (2012): 762-792.
+Autoit is a macro language which runs under MS-Windows. It is very common outside of Academia in the Aimbot-community. That are people who are authoring scripted Artificial Intelligence which can play Flash-games or Windows-games. The aimbot-community is using an existing game, and programs on top a bot, who plays the game autonomously.
 
 ### Box2D Tutorial
 <http://www.iforce2d.net/b2dtut/>
 
 In programming examples for C++ the Box2D physics engine is explained. Many graphical examples are given, of how to place joints and use boxed for creating physics-based games.
 
+### OpenAI gym toolbox for reinforcement learning
+Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J., & Zaremba, W. (2016). OpenAI gym. arXiv preprint arXiv:1606.01540.
+
+OpenAI is a programming environment for creating a motion controller which plays games like Breakout and Pong. It is implemented in the Python programming language and is attractive to mainstream programmers. In most cases, reinforcement learning together with neural networks is used for solving the games.
+
+## Philosophy
+### BEAM robotics
+Hasslacher, Brosl, and Mark W. Tilden. "Living machines." Robotics and autonomous systems 15.1-2 (1995): 143-169.
+
+BEAM robotics is an anti-pattern to normal robotics programming. Instead of creating algorithm, analog hardware is used. The nv-neuron controls self-made biped walkers which are often equipped with solarpanels. The concept is similar to the early braitenberg-vehicles and has created since the year 2000 a maker-movement, called BEAM community.
+
+### Limitations of artificial intelligence
+Dreyfus, Hubert L. "Alchemy and artificial intelligence." (1965).
+
+## Natural language ontology
+### Multimodal planning
+Barry, Jennifer Lynn. Manipulation with diverse actions. Diss. Massachusetts Institute of Technology, 2013.
+
+### Language guided planning
+Kaplan, Russell, Christopher Sauer, and Alexander Sosa. "Beating atari with natural language guided reinforcement learning." arXiv preprint arXiv:1704.05539 (2017).
+
+Domain knowledge about the Atari game "Montezuma’s Revenge" is encoded in natural language primitive and is executed by a DQN neural network.
+
+### Poeticon++
+Yang, Y., Guha, A., Fermüller, C., & Aloimonos, Y. (2014, November). Manipulation action tree bank: A knowledge resource for humanoids. In Humanoid Robots (Humanoids), 2014 14th IEEE-RAS International Conference on (pp. 987-992). IEEE. ----- Yiannis Aloimonos, <https://scholar.google.com/citations?user=7QmEsOwAAAAJ&hl=en&oi=sra>
+
+## Computeranimation
+### Jack virtual human
+Phillips, C. B., & Badler, N. I. (1991). Interactive behaviors for bipedal articulated figures (Vol. 25, No. 4, pp. 359-362). ACM. --- (Norman Badler, <https://scholar.google.com/citations?user=e8e5qGcAAAAJ&hl=en&oi=ao>)
+
+### Twig, an open-source procedural character animation system
+Horswill, I. D. (2009). Lightweight procedural animation with believable physical interactions. IEEE Transactions on Computational Intelligence and AI in Games, 1(1), 39-49. ------ Ian Douglas Horswill, <https://scholar.google.com/citations?user=YZesz7sAAAAJ&hl=en&oi=sra>
+
+### SIMBICON finite state machine for walking
+Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped locomotion control. In ACM Transactions on Graphics (TOG) (Vol. 26, No. 3, p. 105). ACM. ------ Michiel van de Panne, <https://scholar.google.com/citations?user=lJwPbcUAAAAJ&hl=en&oi=ao>
+
+
+## Interactive control
+### Human-in-the-loop
+Olson, Edwin, et al. "Progress toward multi‐robot reconnaissance and the MAGIC 2010 competition." Journal of Field Robotics 29.5 (2012): 762-792.
+
+Instead of programming autonomous robots, the human-operator is put into the control loop. This results into a semi-autonomous system. The human-operator observes the scenario and gives high-level-goals, while the robots are doing lowlevel tasks. The further aim is to reduce the workload for the human-operator, so that he can control a robotics swarm with an interface comparable to a realtime-strategy game.
+
+### Steering
+Reynolds, Craig W. "Steering behaviors for autonomous characters." Game developers conference. Vol. 1999. 1999.
+
+Steering is a simple form of tracking control, which is based on path-following. It works with a feedback loop, that means the current position is compared to the goal position and a reactive movement is executed in realtime.
+
+## Learning from Demonstration
+### Introduction
+Bentivegna, D. C., and Christopher G. Atkeson. "Using primitives in learning from observation." First IEEE-RAS International Conference on Humanoid Robots (Humanoids 2000). 2000.
+
+### Inverse Reinforcement Learning
+Atkeson, C. G., & Schaal, S. (1997, July). Robot learning from demonstration. In ICML (Vol. 97, pp. 12-20).
+
+### DMP
+(Stefan Schaal, <https://scholar.google.com/citations?user=YGQs1AYAAAAJ&hl=en&oi=ao>)
+
+## Behavior Trees
 ### ROS
 Bollini, Mario, et al. "Interpreting and executing recipes with a cooking robot." Experimental Robotics. Springer, Heidelberg, 2013.
+
+## Misc
+### RRT programming
+<http://msl.cs.illinois.edu/~lavalle/sub/rrt.py>
+
+Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 640x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
+
+## Not wanted literature
+### Proof of Learning from demonstration
+Neu, Gergely, and Csaba Szepesvári. "Apprenticeship learning using inverse reinforcement learning and gradient methods." arXiv preprint arXiv:1206.5264 (2012).
+
+The above cited paper is devoted to prove a mathematical system. Instead of asking for practical usage in a robotics competition, the idea is to confuse the reader with mathematical formulas. From a standpoint of computerscience, the used equations are trivial. They are simple sum-signs and gradients to differential equations. From a perspective of explaining the subject it would make sense to replace the formulas with normal Python sourcecode and demonstrate, that even non-mathematician will understand it.
+
+## Weblinks
+* Markdown online editor, <https://jbt.github.io/markdown-editor/>
+* Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
+* Scholarpedia, <http://www.scholarpedia.org>
+* Annotated bibliography in computersciences, <https://en.wikipedia.org/wiki/List_of_important_publications_in_computer_science>
+
 

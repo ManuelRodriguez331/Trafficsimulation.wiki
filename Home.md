@@ -1,6 +1,9 @@
 ### to do
 * perhaps box2d code example 
 * convergent vs divergent thinking
+* Learning from demonstration as time-series chart.
+* computer based training
+* explanation of an annotated bibliography
 
 ### Table of Contents  
 [Introduction](#introduction)
@@ -23,8 +26,7 @@
 [Technical description](#technical)
 * [Learning from demonstration](#learningfromdemonstration)
 
-[Weblinks](#weblinks)
-
+[Annotated Bibliography](#bibliography)
 
 
 <a name="introduction"/></a>
@@ -33,7 +35,7 @@
 ## Motivation for creating a Wiki
 This Wiki has the obligation to identify major research literature for programming a robot. The goal is, to leave out much information as possible. Not the creation of new knowledge is desired, but a knowledge selection. Even the content here in the wiki itself, should be reduced in future.
 
-More than 50M papers are listed at Google Scholar. Additional, many robotics blog are available on the internet. At the websites of major universities are also presentations and thesis available, which are not included in the Google Scholar directory but in normal websearch and every day new papers are created by the community. If we believe Researchgate and Academia.edu, the future wil be, that even non-academics are uploading their papers to the internet and citing each other. I can't see a lack of information, but an information explosion. For the keyword “Robotics”, Google Scholar finds 2M papers and the term “neural networks” results into 1.6M documents. Surely, it is possible to write another paper and upload the idea to one of the preprint servers on the internet, but this wouldn't solve the problem. What is the problem? It is not, of how to build robot. This is already written in the papers which are out. The problem is, what information is relevant which exists today.
+More than 50M papers are listed at Google Scholar. Additional, many robotics blogs are available on the internet. At websites of major universities are available also presentations and thesis, which are not included in the Google Scholar directory but in normal websearch and every day new papers are created by the community. If we believe Researchgate and Academia.edu, the future wil be, that even non-academics are uploading their papers to the internet and citing each other. I can't see a lack of information, but an information explosion. For the keyword “Robotics”, Google Scholar finds 2M papers and the term “neural networks” results into 1.6M documents. Surely, it is possible to write another paper and upload the idea to one of the preprint servers on the internet, but this wouldn't solve the problem. What is the problem? It is not, of how to build robot. This is already written in the papers which are out. The problem is, what information is relevant which exists today.
 
 What is ontopic? Everything which cites relevant literature which is already out there. This can be a paper from Google Scholar or a normal weblog. It must be important and should not increase the chaos. In case of doubt, an information isn't relevant and can be deleted. I think the original Wikipedia is a good role model. The admins there are deleting much and early. The aim is not to promote yet another robotics paper, but to aggregate existing information into a much broader perspective.
 
@@ -45,7 +47,7 @@ You want to edit this Wiki? Nope. That is not allowed. The first alternative is 
 ## Technical background
 Creating a wiki from scratch is not as easy as writing a blog. In the past, the “Wikispaces” provider was a place for free Wikis in the internet. But their service is no longer available for free. The Wikia space is a community devoted to Femdom topics like Starwars and Simpson, which is interesting to read but has nothing to do with engineering. Wikipedia itself has reached a very high standard, especially in the area of Artificial Intelligence, but their target audience is the public. Inside Wikipedia, most authors are non-technicians.
 
-After searching a bit around in the internet, I figured out that github has per default the feature for creating a wiki inside in addition to a programming project. The wiki is not so advanced like a mediawiki installation, but for simple purposes it is more than sufficient. So my idea is, to give it a chance and build a wiki from scratch.
+After searching a bit around in the internet, I figured out that github has per default the feature for creating a wiki in addition to a programming project. The wiki is not so advanced like a mediawiki installation, but for simple purposes it is more than sufficient. So my idea is, to give it a chance and build a wiki from scratch.
 
 
 
@@ -54,7 +56,7 @@ After searching a bit around in the internet, I figured out that github has per 
 <a name="bringroboticsforward"/></a>
 ## How to bring robotics forward?
 1. imagine a complicated task, for example pick&place with an arduino robotarm an object.
-2. try out a possible solution which has to do with Artificial Intelligence for example Neural networks or Reinforcement Learning
+2. try out a possible solution which has to do with Artificial Intelligence for example Reinforcement Learning
 3. In nearly all cases the solution will not work. This results into frustration.
 4. Write a paper about the issue, and explain what is going wrong
 5. repeat the process with another task, and a new solution
@@ -63,7 +65,7 @@ After searching a bit around in the internet, I figured out that github has per 
 ## How to publish a paper
 The Lyx textprocessor is the most advanced tool for academic writing. In contrast to Google Docs, it supports hyphenations, floating figures and the text can be entered offline. For getting the standard scholarly look, select the column mode and use the font Computer Modern Roman. At the end of the document, the bibtex-compatible reference list must be insert. Sometimes, Lyx crashes. I have no idea why, perhaps it runs more smoothly under MS-Windows.
 
-After converting the document into the PDF format, it can be uploaded to preprint server. Either a commercial one which is financed by ads or a institutional repository which is financed by the public. The prediction is, that the paper will never get be cited, because it is not in the Google Scholar directory. And if the paper is not in that directory, no other author will find it and so it will get no citations. That is a tragedy, but as a reparation, a normal Google websearch will find the document and the file can be downloaded by other users.
+After converting the document into the PDF format, it can be uploaded to a preprint server. Either a commercial one which is financed by ads or a institutional repository which is financed by the public. The prediction is, that the paper will never get be cited, because it is not in the Google Scholar directory. And if the paper is not in that directory, no other author will find it and so it will get no citations. That is a tragedy, but as a reparation, a normal Google websearch will find the document and the file can be downloaded by other users.
 
 The writing style of an academic paper should be oriented on prose, that means natural colloquial speech is enough. If the text has no references to other sources, it is not a problem. In case of doubt it is good idea to leave out any citations. They can be inserted later or never. The own paper is not Wikipedia, so no admin will press the deletion button. Nice looking graphics and mindmaps can be created with the “dia” software which is opensource like Lyx. The software is available for all major operating system and can export a file to the .svg vector format.
 
@@ -71,7 +73,7 @@ The writing style of an academic paper should be oriented on prose, that means n
 ## Writing in English
 Non-native speaker are in trouble, because their English is on the level of globish English. This language has not more than 1000 words, and if the speaker isn't an expert for grammar, this will lowering the quality further. But, writing a paper in globish is better, than use any other language. The good news is, that the writing skills are increasing dramatically with practice. That means, even if someone has never before written an essay in English he needs not more than 6 months to be great in that language.
 
-A simple but effective hint for beginners is to nver stop writing, and if the spellchecker marked a word as an error, the best option is to ignore it, and write the paper up to the end. Only at the end of the text, the spelling errors should be corrected, so the writing workflow remains stable. If during writing down a sentence some word is unknown, then an bilingual “German to English” dictionary is a great help. Other dictionaries like English-to-English, or English-to-german are useless in daily practice. A word by Word translation works surprisingly good, the rest is a question of enough practice. Writing as much papers and blog posts as possible in English is a good training.
+A simple but effective hint for beginners is to never stop writing, and if the spellchecker marked a word as an error, the best option is to ignore it, and write the paper up to the end. Only at the end of the text, the spelling errors should be corrected, so the writing workflow remains stable. If during writing down a sentence some word is unknown, then an bilingual “German to English” dictionary is a great help. Other dictionaries like English-to-English, or English-to-german are useless in daily practice. A word by Word translation works surprisingly good, the rest is a question of practice. Writing as much papers and blog posts as possible in English is a good training.
 
 
 
@@ -202,8 +204,47 @@ Describing the goal curve can be done with manual demonstration which is generat
 2. how the shape of the curve looks like
 
 
-<a name="weblinks"/></a>
-# Weblinks
+<a name="bibliography"/></a>
+# Annotated Bibliography
+## Weblinks
 * Markdown online editor, <https://jbt.github.io/markdown-editor/>
 * Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
 * Scholarpedia, <http://www.scholarpedia.org>
+
+## Papers
+### Learning from Demonstration
+Bentivegna, D. C., and Christopher G. Atkeson. "Using primitives in learning from observation." First IEEE-RAS International Conference on Humanoid Robots (Humanoids 2000). 2000.
+
+### BEAM robotics
+Hasslacher, Brosl, and Mark W. Tilden. "Living machines." Robotics and autonomous systems 15.1-2 (1995): 143-169.
+
+### RRT programming
+http://msl.cs.illinois.edu/~lavalle/sub/rrt.py
+
+Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 649x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
+
+### Multimodal planning
+Barry, Jennifer Lynn. Manipulation with diverse actions. Diss. Massachusetts Institute of Technology, 2013.
+
+### Autoit scripting AI
+Carvalho, Matheus C. Practical Laboratory Automation: Made Easy with AutoIt. John Wiley & Sons, 2017.
+
+### Philosophical insights about limitations of artificial intelligence
+Dreyfus, Hubert L. "Alchemy and artificial intelligence." (1965).
+
+### Language guided planning
+Kaplan, Russell, Christopher Sauer, and Alexander Sosa. "Beating atari with natural language guided reinforcement learning." arXiv preprint arXiv:1704.05539 (2017).
+
+Domain knowledge about the Atari game "Montezuma’s Revenge" is encoded in natural language primitive and is executed by a DQN neural network.
+
+### Interactive control
+Olson, Edwin, et al. "Progress toward multi‐robot reconnaissance and the MAGIC 2010 competition." Journal of Field Robotics 29.5 (2012): 762-792.
+
+### Box2D Tutorial
+<http://www.iforce2d.net/b2dtut/>
+
+In programming examples for C++ the Box2D physics engine is explained. Many graphical examples are given, of how to place joints and use boxed for creating physics-based games.
+
+### ROS
+Bollini, Mario, et al. "Interpreting and executing recipes with a cooking robot." Experimental Robotics. Springer, Heidelberg, 2013.
+

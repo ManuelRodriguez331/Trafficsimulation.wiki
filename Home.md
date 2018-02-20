@@ -196,6 +196,11 @@ BEAM robotics is an anti-pattern to normal robotics programming. Instead of crea
 ### Limitations of artificial intelligence
 Dreyfus, Hubert L. "Alchemy and artificial intelligence." (1965).
 
+Heßler, Martina. "Die Halle 54 bei Volkswagen und die Grenzen der Automatisierung." Zeithistorische Forschungen 11 (2014): 56-76.
+
+German paper about problems in overengineering in "Hall 54" at VW. They have equipped in the 1980s the production 
+line with robots and the result was a loss in productivity and frustration for the human workers.
+
 ## Natural language ontology
 ### Multimodal planning
 Barry, Jennifer Lynn. Manipulation with diverse actions. Diss. Massachusetts Institute of Technology, 2013.
@@ -240,6 +245,11 @@ Atkeson, C. G., & Schaal, S. (1997, July). Robot learning from demonstration. In
 ### DMP
 (Stefan Schaal, <https://scholar.google.com/citations?user=YGQs1AYAAAAJ&hl=en&oi=ao>)
 
+### Table tennis with robotarm
+Englert, Peter, et al. "Model-based imitation learning by probabilistic trajectory matching." Robotics and Automation (ICRA), 2013 IEEE International Conference on. IEEE, 2013.
+
+Explains the Learning from demonstration idea on the example of table tennis with a real robot arm. In a diagram, the shape of the expert demonstration is shown together with the automatic controller which is working with a neural network.
+
 ## Behavior Trees
 ### ROS
 Bollini, Mario, et al. "Interpreting and executing recipes with a cooking robot." Experimental Robotics. Springer, Heidelberg, 2013.
@@ -250,11 +260,23 @@ Bollini, Mario, et al. "Interpreting and executing recipes with a cooking robot.
 
 Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 640x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
 
+
+
 ## Not wanted literature
 ### Proof of Learning from demonstration
 Neu, Gergely, and Csaba Szepesvári. "Apprenticeship learning using inverse reinforcement learning and gradient methods." arXiv preprint arXiv:1206.5264 (2012).
 
 The above cited paper is devoted to prove a mathematical system. Instead of asking for practical usage in a robotics competition, the idea is to confuse the reader with mathematical formulas. From a standpoint of computerscience, the used equations are trivial. They are simple sum-signs and gradients to differential equations. From a perspective of explaining the subject it would make sense to replace the formulas with normal Python sourcecode and demonstrate, that even non-mathematician will understand it.
+
+### Learning from demonstration
+Brys, Tim, et al. "Reinforcement Learning from Demonstration through Shaping." IJCAI. 2015.
+
+In the domain of “Mario AI” a Learning from demonstration algorithm is presented. The sourcecode is missing, the paper contains too much equations and is hard to understand. The idea in general “inverse reinforcement learning” is right and powerful but the implementation is not reproducible.
+
+### Teleoperation
+Omarali, Bukeikhan, et al. "Real-Time Predictive Control of an UR5 Robotic Arm Through Human Upper Limb Motion Tracking." Proceedings of the Companion of the 2017 ACM/IEEE International Conference on Human-Robot Interaction. ACM, 2017.
+
+Short, and boring paper about the combination between teleoperation and model predictive control. The human-operator sets with his movement abstract goals, which are fulfilled by the motion controller in the robot system. The controller itself is a pid-controller that means it is not real model-predictive-control but only a tracking of a spline-curve. If the movements are more complex and go through obstacle the system will fail.
 
 ## Weblinks
 * Markdown online editor, <https://jbt.github.io/markdown-editor/>

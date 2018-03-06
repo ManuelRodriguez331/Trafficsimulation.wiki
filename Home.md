@@ -1,8 +1,3 @@
-### to do
-* Learning from demonstration as time-series chart.
-* computer based training
-
-
 ### Table of Contents  
 [Introduction](#introduction)
 
@@ -187,6 +182,18 @@ Brockman, G., Cheung, V., Pettersson, L., Schneider, J., Schulman, J., Tang, J.,
 
 OpenAI is a programming environment for creating a motion controller which plays games like Breakout and Pong. It is implemented in the Python programming language and is attractive to mainstream programmers. In most cases, reinforcement learning together with neural networks is used for solving the games.
 
+
+### Q-Learning
+http://mnemstudio.org/path-finding-q-learning-tutorial.htm
+
+Step by step tutorial for implementing a q-learning algorithm. A q-table is explained and the learning step for updating the values.
+
+### RRT programming
+<http://msl.cs.illinois.edu/~lavalle/sub/rrt.py>
+
+Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 640x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
+
+
 ## Philosophy
 ### BEAM robotics
 Hasslacher, Brosl, and Mark W. Tilden. "Living machines." Robotics and autonomous systems 15.1-2 (1995): 143-169.
@@ -198,12 +205,13 @@ Dreyfus, Hubert L. "Alchemy and artificial intelligence." (1965).
 
 Heßler, Martina. "Die Halle 54 bei Volkswagen und die Grenzen der Automatisierung." Zeithistorische Forschungen 11 (2014): 56-76.
 
-German paper about problems in overengineering in "Hall 54" at VW. They have equipped in the 1980s the production 
-line with robots and the result was a loss in productivity and frustration for the human workers.
+German paper about problems in overengineering in "Hall 54" at VW. They have equipped in the 1980s the production line with robots and the result was a loss in productivity and frustration for the human workers. So the idea of VW was, that the robots are wrong and they decided to stop all automation projects. Today, human workers assembly the cars manual in the Transparent Factory.
 
 ## Natural language ontology
 ### Multimodal planning
 Barry, Jennifer Lynn. Manipulation with diverse actions. Diss. Massachusetts Institute of Technology, 2013.
+
+RRT is used together with motion primitive for sampling the action-space.
 
 ### Language guided planning
 Kaplan, Russell, Christopher Sauer, and Alexander Sosa. "Beating atari with natural language guided reinforcement learning." arXiv preprint arXiv:1704.05539 (2017).
@@ -223,6 +231,15 @@ Horswill, I. D. (2009). Lightweight procedural animation with believable physica
 ### SIMBICON finite state machine for walking
 Yin, K., Loken, K., & Van de Panne, M. (2007, August). Simbicon: Simple biped locomotion control. In ACM Transactions on Graphics (TOG) (Vol. 26, No. 3, p. 105). ACM. ------ Michiel van de Panne, <https://scholar.google.com/citations?user=lJwPbcUAAAAJ&hl=en&oi=ao>
 
+Simbicon was a project in computeranimation for a biped character. It uses handcrafted Finite-state-machines which were developed as domain-knowledge. At least in the simulator, it works great.
+
+### Keyframe vs trajectory based teaching
+Akgun, Baris, et al. "Keyframe-based learning from demonstration." International Journal of Social Robotics 4.4 (2012): 343-355.
+
+### Keyframe + motion primitive
+Clegg, Alexander, et al. "Animating human dressing." ACM Transactions on Graphics (TOG) 34.4 (2015): 116.
+
+The papers shows motion primitive plus keyframes for animating a cloth-dressing workflow
 
 ## Interactive control
 ### Human-in-the-loop
@@ -250,16 +267,48 @@ Englert, Peter, et al. "Model-based imitation learning by probabilistic trajecto
 
 Explains the Learning from demonstration idea on the example of table tennis with a real robot arm. In a diagram, the shape of the expert demonstration is shown together with the automatic controller which is working with a neural network.
 
+## Case-based reasoning
+### Learning from Demonstration
+Atkeson, Christopher G., and Stefan Schaal. "Learning tasks from a single demonstration." Robotics and Automation, 1997. Proceedings., 1997 IEEE International Conference on. Vol. 2. IEEE, 1997.
+
+Most important paper about “Learning from demonstration”. It describes the general idea on the pendulum swing up task. The feature which is recorded from the human demonstration is the angle. The tracking controller is trying to follow the recording in the replay.
+
+### Discrete case-based planning
+Ontanón, Santiago, et al. "Learning from human demonstrations for real-time case-based planning." (2009).
+
+The case-based planner “Darmok 2 (D2)” implements a learning-from-demonstration strategy on a symbolic level. He analyses existing gamelogs and create case-library.
+
+### Continuous case-based reasoning
+Ram, Ashwin, and Juan Carlos Santamaria. "Continuous case-based reasoning." Artificial Intelligence 90.1-2 (1997): 25-77.
+
+page 14: sensory input and motion commands are recorded over time and stored in a case-based reasoning system
+
+
 ## Behavior Trees
 ### ROS
 Bollini, Mario, et al. "Interpreting and executing recipes with a cooking robot." Experimental Robotics. Springer, Heidelberg, 2013.
 
+Describes the PR2 baking robot, which uses a recipe library for compiling actions. It is comparable to the Knowrob pipeline, in which knowledge is stored with natural language ontologies.
+
+## Neural Network
+### Neural Turing Machine
+OLIVEIRA JUNIOR, Wilson Rosa de. "Turing's analysis of computation and artificial neural network." (2004).
+
+Phd Thesis about the history of neural turing machines. The external turing machine is explained, which is equal to the implementation of Deep Mind. A neural network stores the output onto a tape, and get access to the tape later. In the paper also a history of the neural turing machine is given. It seems that McCulloch has had the same idea in past.
+
+Greve, Rasmus Boll, Emil Juul Jacobsen, and Sebastian Risi. "Evolving neural turing machines for reward-based learning." Proceedings of the Genetic and Evolutionary Computation Conference 2016. ACM, 2016.
+
+The figure on page 3 shows a combination between a artificial neural network which is evolved with the NEAT algorithm and a turing-machine. The neural network is the main program which controls the system. It uses the memory of the turing-machine as an external memory.
+
+### Forward simulation with a Neural Network
+Grzeszczuk, Radek, Demetri Terzopoulos, and Geoffrey Hinton. "Neuroanimator: Fast neural network emulation and control of physics-based models." Proceedings of the 25th annual conference on Computer graphics and interactive techniques. ACM, 1998.
+
+Instead of using a physics engine to predict future system states, a trained neural network is used which speeds up the performance. A second advantage is, that neural networks are analytically differentiable which makes it easy to compute optimal controllers. Hints from the paper are:
+- use many small networks instead of one big networks (one for torso, one for the arm and one for the leg)
+- learning of changes instead of absolute positions
+
 ## Misc
-### RRT programming
-<http://msl.cs.illinois.edu/~lavalle/sub/rrt.py>
-
-Contains sourcecode in Python for programming the RRT (rapidly exploring random trees) algorithm. The example is very short and shows how to select the next node in the graph. It is done from outside, that means a random point in the area of 640x480 pixel is selected and for that point the nearest node in the RRT-graph is determined.
-
+n.n.
 
 
 ## Not wanted literature
@@ -280,8 +329,8 @@ Short, and boring paper about the combination between teleoperation and model pr
 
 ## Weblinks
 * Markdown online editor, <https://jbt.github.io/markdown-editor/>
+* Markdown toc table-of-contents generator, <https://ecotrust-canada.github.io/markdown-toc/>
 * Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
 * Scholarpedia, <http://www.scholarpedia.org>
 * Annotated bibliography in computersciences, <https://en.wikipedia.org/wiki/List_of_important_publications_in_computer_science>
-
 

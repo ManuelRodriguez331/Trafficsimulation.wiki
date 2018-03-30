@@ -10,6 +10,8 @@
 [Technical description](#technical)
 * [Learning from demonstration](#learningfromdemonstration)
 
+[Short notes](#notes)
+
 [Annotated Bibliography](#bibliography)
 
 
@@ -163,6 +165,15 @@ Describing the goal curve can be done with manual demonstration which is generat
 1. how to bring the real pendulum to the wanted curve
 2. how the shape of the curve looks like
 
+<a name="notes"/></a>
+# Short notes
+AAAI:
+* is a scientific society: Association for the Advancement of Artificial Intelligence
+* AI magazine journal: <https://aaai.org/ojs/index.php/aimagazine/issue/archive> Articles from Fall 2016 backwards are provided as OpenAccess
+
+other societies:
+* IEEE Robotics and Automation Society (paywall protected papers)
+* ACM SIGAI (1000 members)
 
 <a name="bibliography"/></a>
 # Annotated Bibliography
@@ -333,4 +344,5 @@ Short, and boring paper about the combination between teleoperation and model pr
 * Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
 * Scholarpedia, <http://www.scholarpedia.org>
 * Annotated bibliography in computersciences, <https://en.wikipedia.org/wiki/List_of_important_publications_in_computer_science>
+
 

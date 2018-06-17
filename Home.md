@@ -61,6 +61,12 @@ Non-native speaker are in trouble, because their English is on the level of glob
 
 A simple but effective hint for beginners is to never stop writing, and if the spellchecker marked a word as an error, the best option is to ignore it, and write the paper up to the end. Only at the end of the text, the spelling errors should be corrected, so the writing workflow remains stable. If during writing down a sentence some word is unknown, then an bilingual “German to English” dictionary is a great help. Other dictionaries like English-to-English, or English-to-german are useless in daily practice. A word by Word translation works surprisingly good, the rest is a question of practice. Writing as much papers and blog posts as possible in English is a good training.
 
+## Peer-review for newbies
+A peer-review is quality assessment of a submitted document. In most cases, it is done with the aim to publish a peer-reviewed journal. Most papers in Google Scholar get a peer-review before they get published. This helps to increase the quality and prevent spam.
+
+But how exactly is a good peer-review is done? In a so called Open Peerreview process the interactions between author and reviewer become transparent. That means, everyone can read why a paper gets rejected. Transparency alone is not enough, the more important question is, what are the criteria to judge. A peer-reviewer has two options to select the next paper for a peer-review. The normal way is to chose the next one, that means a paper which was submitted in the last week. This helps to reduce the time, between submission and peer review. The problem with that mode is, that not the peer-reviewer but the author defines the topic. For example, the author submits a paper about Artificial General Intelligence, but the peer-reviewer want's to read a paper about neural networks. In most cases, the mismatch results into a negative peer-review. That means, before the peer-reviewer has read the introduction he knows, that he doesn't like the paper. He will write a polite but negative outlook about the quality of the paper.
+
+The better alternative is to review the papers from a cache. That means, the reviewer has a need, for example he is searching for a paper about neural networks and then he searches the incoming queue of all submitted document for a paper from that domain. In most cases he likes the paper, because it fits perfectly to his own needs as a reader. The peer-review will be more tolerant about the paper. Even low quality paper get a positive outlook.
 
 
 <a name="projectspast"/></a>
@@ -344,5 +350,4 @@ Short, and boring paper about the combination between teleoperation and model pr
 * Openwetware "lab wiki", <https://openwetware.org/wiki/Main_Page>
 * Scholarpedia, <http://www.scholarpedia.org>
 * Annotated bibliography in computersciences, <https://en.wikipedia.org/wiki/List_of_important_publications_in_computer_science>
-
 
